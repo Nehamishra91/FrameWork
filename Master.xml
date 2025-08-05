@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite" thread-count="5" parallel="tests">
+    <listeners>
+
+        <listener class-name="Utilities.ExtentReportManager"></listener>
+
+    </listeners>
+
+    <test name="Edge" >
+        <parameter name="os" value="Windows"></parameter>
+        <parameter name="browser" value="Edge"></parameter>
+        
+        <classes>
+            <class name="TestClass.TC001_AccountRegistrationTest">
+                <methods>
+                    <include name="verifyAcoountRegistraion"/>
+                </methods>
+            </class>
+
+            <class name="TestClass.TC002_LoginTest">
+                <methods>
+                    <include name="verifyTestLogin"/>
+                </methods>
+            </class>
+
+            <!--class name="TestClass.TC003_LoginDDT">
+                <methods>
+                    <include name="verifyLoginData"/>
+                </methods>
+            </class>-->
+
+        </classes>
+    </test>
+
+
+
+
+
+</suite>

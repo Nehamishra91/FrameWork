@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite" thread-count="5" parallel="tests">
+    <test name="Edge" >
+        <parameter name="os" value="Windows"></parameter>
+        <parameter name="browser" value="Edge"></parameter>
+        
+        <classes>
+            <class name="TestClass.TC001_AccountRegistrationTest">
+                <methods>
+                    <include name="verifyAcoountRegistraion"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Chrome">
+        <parameter name="os" value="Windows"></parameter>
+        <parameter name="browser" value="Chrome"></parameter>
+
+        <classes>
+            <class name="TestClass.TC001_AccountRegistrationTest">
+                <methods>
+                    <include name="verifyAcoountRegistraion"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+
+
+</suite>
